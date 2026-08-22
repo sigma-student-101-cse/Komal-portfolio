@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: purple;
+    color: #F8FAFC;
+}
+
+/* Navbar */
+
+header {
+    background: #0F0B1F;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(135deg, #4C1D95, #7E22CE,#DB2777);
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-text p:first-child {
+    font-size: 20px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+.hero-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+
+/* Sections */
+
+section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+
+/* About */
+
+.about-box {
+    max-width: 800px;
+    margin: auto;
+    background: black;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.about-box h3 {
+    margin-bottom: 15px;
+}
+
+
+/* Education */
+
+.education-card {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background: black;
+    border-left: 5px solid #2563eb;
+    border-radius: 8px;
+}
+
+
+/* Skills */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills {
+    background: black;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    font-weight: bold;
+}
+
+.skills.education-card {
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+
+/* Projects */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.projects-card {
+    background: black;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.projects-card h3 {
+    margin-bottom: 10px;
+}
+.projects-card img{
+    width:100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+
+/* Certificates */
+
+.certificate-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.certificate-card {
+    background: black;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+.certificate-card img{
+    width:100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+
+
+
+/* Contact */
+
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    background: black;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-box p {
+    margin: 12px;
+}
+
+.contact-box a {
+    color: #2563eb;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background: #111827;
+    color: white;
+    padding: 20px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .project-container,
+    .certificate-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+.hero-image{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.hero-image img{
+    width: 250px;
+    height: 250 px;
+    object-fit: cover;
+    border-radius: 50% ;
+}
